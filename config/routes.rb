@@ -58,7 +58,8 @@ Rails.application.routes.draw do
   get  'compensation_reports/:id', to: 'compensation_reports#show', as: :compensation_report
 
   get "home/index"
-  get "gdpr", to: "pages#gdpr"
+  get  "gdpr", to: "pages#gdpr"
+  post "year-in-review-2026/send", to: "pages#send_year_in_review", as: :send_year_in_review
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
   # Reveal health status on /up that returns 200 if the app boots with no exceptions, otherwise 500.

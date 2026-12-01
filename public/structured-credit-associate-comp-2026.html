@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CLO, ABF &amp; Structured Credit — Investment Associate Compensation, London 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --black: #000; --dark: #111; --mid: #444; --light-mid: #888;
+  --border: #e0e0e0; --bg: #f8f9fa; --white: #fff;
+  --navy: #1a3a5c; --gold: #c8a96e;
+}
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', sans-serif; background: var(--white); color: var(--dark); font-size: 16px; line-height: 1.75; }
+
+.side-nav { position: fixed; left: 0; top: 0; height: 100vh; width: 200px; background: var(--black); z-index: 100; display: flex; flex-direction: column; padding: 32px 0; }
+.nav-logo { font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 700; color: var(--white); padding: 0 28px 32px; border-bottom: 1px solid #222; letter-spacing: 0.05em; }
+.nav-links { list-style: none; padding: 24px 0; flex: 1; overflow-y: auto; }
+.nav-link { display: flex; align-items: center; gap: 12px; padding: 10px 28px; color: #999; text-decoration: none; font-size: 12px; font-weight: 500; letter-spacing: 0.04em; transition: color 0.2s; white-space: nowrap; }
+.nav-link:hover, .nav-link.active { color: var(--white); }
+.nav-dot { width: 5px; height: 5px; border-radius: 50%; background: #444; flex-shrink: 0; transition: background 0.2s; }
+.nav-link:hover .nav-dot, .nav-link.active .nav-dot { background: var(--white); }
+.nav-footer { padding: 24px 28px 0; border-top: 1px solid #222; font-size: 10px; color: #555; line-height: 1.6; }
+
+.main { margin-left: 200px; min-height: 100vh; }
+.confidential-badge { position: fixed; top: 20px; right: 24px; background: #fff3cd; border: 1px solid #c8a96e; color: #7a5f2a; font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; padding: 4px 10px; border-radius: 3px; z-index: 200; }
+
+.hero { background: var(--black); color: var(--white); padding: 80px 64px 72px; }
+.hero-eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin-bottom: 20px; }
+.hero h1 { font-family: 'Playfair Display', serif; font-size: 42px; font-weight: 700; line-height: 1.18; margin-bottom: 10px; max-width: 760px; }
+.hero h1 em { font-style: italic; font-weight: 400; color: #ccc; }
+.hero-sub { font-size: 15px; color: #aaa; margin-top: 16px; max-width: 580px; line-height: 1.65; }
+.hero-meta { display: flex; gap: 32px; margin-top: 36px; flex-wrap: wrap; }
+.hero-meta-item { display: flex; flex-direction: column; gap: 4px; }
+.hero-meta-label { font-size: 10px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #666; }
+.hero-meta-value { font-size: 14px; font-weight: 500; color: var(--white); }
+
+.section { padding: 64px 64px; border-bottom: 1px solid var(--border); }
+.section:last-child { border-bottom: none; }
+.section-label { font-size: 10px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
+.section-title { font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 700; color: var(--black); margin-bottom: 32px; line-height: 1.25; }
+
+.chart-block { margin-bottom: 52px; }
+.chart-row { margin-bottom: 10px; }
+.chart-title { font-size: 12px; font-weight: 600; color: var(--dark); margin-bottom: 4px; }
+.chart-sub-title { font-size: 11px; font-weight: 600; color: #666; margin-bottom: 4px; margin-top: 10px; }
+.chart-note { font-size: 10px; color: var(--light-mid); margin-bottom: 12px; line-height: 1.5; max-width: 700px; }
+.chart-svg-wrap { overflow-x: auto; }
+
+.summary-bullets { margin-top: 16px; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 5px; max-width: 760px; }
+.summary-bullets li { font-size: 12.5px; color: #444; padding-left: 16px; position: relative; line-height: 1.6; }
+.summary-bullets li::before { content: "—"; position: absolute; left: 0; color: var(--gold); font-weight: 600; }
+
+.keynote { background: #fff8ed; border-left: 3px solid var(--gold); border-radius: 0 4px 4px 0; padding: 14px 18px; margin-bottom: 32px; max-width: 760px; }
+.keynote-label { font-size: 9px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin-bottom: 5px; }
+.keynote p { font-size: 13px; color: #3a2e1a; line-height: 1.65; }
+
+.methodology { background: var(--bg); border-radius: 6px; padding: 24px 28px; max-width: 760px; }
+.methodology p { font-size: 13px; color: var(--mid); line-height: 1.75; margin-bottom: 8px; }
+.methodology p:last-child { margin-bottom: 0; }
+
+.report-footer { background: var(--black); color: #666; font-size: 11px; padding: 24px 64px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+.report-footer a { color: #999; text-decoration: none; }
+
+@media (max-width: 900px) {
+  .side-nav { display: none; }
+  .main { margin-left: 0; }
+  .hero, .section { padding-left: 28px; padding-right: 28px; }
+  .report-footer { padding-left: 28px; padding-right: 28px; }
+  .confidential-badge { right: 12px; }
+}
+</style>
+</head>
+<body>
+
+<div class="confidential-badge">Confidential</div>
+
+<nav class="side-nav">
+  <div class="nav-logo">G&amp;P</div>
+  <ul class="nav-links">
+    <li><a href="#overview" class="nav-link active"><span class="nav-dot"></span>Overview</a></li>
+    <li><a href="#hf" class="nav-link"><span class="nav-dot"></span>Hedge Funds</a></li>
+    <li><a href="#megafund" class="nav-link"><span class="nav-dot"></span>US Megafund</a></li>
+    <li><a href="#am" class="nav-link"><span class="nav-dot"></span>Asset Managers</a></li>
+    <li><a href="#bb" class="nav-link"><span class="nav-dot"></span>Bulge Bracket</a></li>
+    <li><a href="#mm" class="nav-link"><span class="nav-dot"></span>Mid Market</a></li>
+    <li><a href="#methodology" class="nav-link"><span class="nav-dot"></span>Methodology</a></li>
+  </ul>
+  <div class="nav-footer">Gerold &amp; Partners<br>Executive Search<br><br>recruitment@<br>geroldpartners.com</div>
+</nav>
+
+<div class="main">
+
+<section class="hero" id="overview">
+  <div class="hero-eyebrow">Compensation Benchmarking · London 2026</div>
+  <h1>CLO, ABF &amp; Structured Credit<br><em>Investment Associate Compensation</em></h1>
+  <p class="hero-sub">Buy-side and sell-side benchmarks for Investment Associates across CLOs, asset-based finance, fund finance, and structured credit. London, FY2025.</p>
+  <div class="hero-meta">
+    <div class="hero-meta-item"><span class="hero-meta-label">Market</span><span class="hero-meta-value">London</span></div>
+    <div class="hero-meta-item"><span class="hero-meta-label">Reference period</span><span class="hero-meta-value">FY2025</span></div>
+    <div class="hero-meta-item"><span class="hero-meta-label">Published</span><span class="hero-meta-value">2026</span></div>
+    <div class="hero-meta-item"><span class="hero-meta-label">Source</span><span class="hero-meta-value">Gerold &amp; Partners proprietary</span></div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     HEDGE FUNDS
+     Data: 4 prints
+     Base:  £95k / £115k / £120k / £125k  → med £117k, range £93–£128k
+     Bonus: £120k / £110k / £135k / £170k → med £128k, range £107–£173k
+     TC:    £215k / £230k / £260k / £285k → med £245k, range £212–£288k
+
+     BASE row  — axis £80k–£140k, range 60k, 638px → 10.633px/k
+       pixel(v) = 80 + (v−80)×10.633
+       £80k=80  £90k=186  £100k=293  £110k=399  £120k=506  £130k=612  £140k=718
+       £93k  = 80+(13×10.633)=80+138=218
+       £105k = 80+(25×10.633)=80+266=346   ← Q1 approx
+       £117k = 80+(37×10.633)=80+393=473   ← med
+       £122k = 80+(42×10.633)=80+447=527   ← Q3 approx
+       £128k = 80+(48×10.633)=80+511=591
+
+     BONUS row — axis £95k–£185k, range 90k, 638px → 7.089px/k
+       pixel(v) = 80 + (v−95)×7.089
+       £95k=80  £110k=186  £125k=293  £140k=399  £155k=506  £170k=612  £185k=718
+       £107k = 80+(12×7.089)=80+85=165
+       £115k = 80+(20×7.089)=80+142=222   ← Q1
+       £128k = 80+(33×7.089)=80+234=314   ← med
+       £150k = 80+(55×7.089)=80+390=470   ← Q3
+       £173k = 80+(78×7.089)=80+553=633
+
+     TC row    — axis £200k–£300k, range 100k, 638px → 6.38px/k
+       pixel(v) = 80 + (v−200)×6.38
+       £200k=80  £225k=239  £250k=399  £275k=558  £300k=718
+       £212k = 80+(12×6.38)=80+77=157
+       £224k = 80+(24×6.38)=80+153=233   ← Q1
+       £245k = 80+(45×6.38)=80+287=367   ← med
+       £267k = 80+(67×6.38)=80+428=508   ← Q3
+       £288k = 80+(88×6.38)=80+561=641
+     ══════════════════════════════════════════════ -->
+<!-- ══ SECTION 01: US HEDGE FUNDS ══
+  3 prints: $40bn+ ABF 2yr £215k TC / $50bn+ ABF 4yr £230k TC / $30bn+ ABF 5yr £260k TC
+  Base: £95k £120k £125k → min £93k Q1 £107k med £120k Q3 £123k max £127k
+  Bonus: £120k £110k £135k → min £108k Q1 £113k med £120k Q3 £130k max £137k
+  TC: £215k £230k £260k → min £212k Q1 £220k med £230k Q3 £248k max £262k
+
+  BASE axis £80k–£140k range 60k → 10.633px/k  pixel=80+(v−80)×10.633
+    £93k=80+(13×10.633)=218  £107k=80+(27×10.633)=367  £120k=80+(40×10.633)=505
+    £123k=80+(43×10.633)=537  £127k=80+(47×10.633)=580
+  BONUS axis £95k–£155k range 60k → 10.633px/k  pixel=80+(v−95)×10.633
+    £108k=80+(13×10.633)=218  £113k=80+(18×10.633)=271  £120k=80+(25×10.633)=346
+    £130k=80+(35×10.633)=452  £137k=80+(42×10.633)=527
+  TC axis £200k–£275k range 75k → 8.507px/k  pixel=80+(v−200)×8.507
+    £212k=80+(12×8.507)=182  £220k=80+(20×8.507)=250  £230k=80+(30×8.507)=335
+    £248k=80+(48×8.507)=488  £262k=80+(62×8.507)=607
+-->
+<section class="section" id="hf">
+  <div class="section-label">Section 01</div>
+  <div class="section-title">US Hedge Funds <span style="font-family:Inter,sans-serif;font-size:14px;font-weight:400;color:#888;">($30bn–$50bn AUM · ABF / Fund Finance)</span></div>
+
+  <div class="keynote">
+    <div class="keynote-label">Key observation</div>
+    <p>Illiquid private markets (ABF direct lending, fund finance, bespoke structured credit) pay materially more than broadly syndicated markets such as CLOs. The primary driver is fees: private market funds charge higher management and performance fees than CLO managers, expanding the bonus pool available to investment staff. Associates at ABF-focused funds regularly see total compensation 30–50% above CLO desk peers at equivalent seniority. The figures below reflect the full buy-side range; CLO-only roles will typically sit in the lower half of the distribution.</p>
+  </div>
+
+  <div class="chart-block">
+    <div class="chart-title">Investment Associate (2–5 yrs) · ABF / Fund Finance · 3 prints · FY2025</div>
+    <div class="chart-note">Whiskers = observed min–max. Box Q1–Q3. Line = median. Carry excluded. All figures gross GBP. Each row uses its own axis.</div>
+
+    <div class="chart-row">
+      <div class="chart-svg-wrap">
+        <svg width="740" height="68" viewBox="0 0 740 68" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+          <text x="80"  y="55" font-size="10" fill="#888" text-anchor="middle">£80k</text>
+          <text x="293" y="55" font-size="10" fill="#888" text-anchor="middle">£100k</text>
+          <text x="506" y="55" font-size="10" fill="#888" text-anchor="middle">£120k</text>
+          <text x="718" y="55" font-size="10" fill="#888" text-anchor="middle">£140k</text>
+          <line x1="80"  y1="10" x2="80"  y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="293" y1="10" x2="293" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="506" y1="10" x2="506" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="718" y1="10" x2="718" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <text x="8" y="26" font-size="11" fill="#444" font-weight="500">Base</text>
+          <line x1="218" y1="15" x2="218" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <line x1="218" y1="22" x2="367" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="367" y="9" width="170" height="26" fill="#e8ecf0" stroke="#b0b8c4" stroke-width="1.5" rx="2"/>
+          <line x1="505" y1="9" x2="505" y2="35" stroke="#1a3a5c" stroke-width="2.5"/>
+          <line x1="537" y1="22" x2="580" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <line x1="580" y1="15" x2="580" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <text x="212" y="7" font-size="9" fill="#888" text-anchor="middle">£93k</text>
+          <text x="505" y="7" font-size="9" fill="#1a3a5c" text-anchor="middle" font-weight="600">med £120k</text>
+          <text x="588" y="7" font-size="9" fill="#888" text-anchor="middle">£127k</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-svg-wrap">
+        <svg width="740" height="68" viewBox="0 0 740 68" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+          <text x="80"  y="55" font-size="10" fill="#888" text-anchor="middle">£95k</text>
+          <text x="293" y="55" font-size="10" fill="#888" text-anchor="middle">£115k</text>
+          <text x="506" y="55" font-size="10" fill="#888" text-anchor="middle">£135k</text>
+          <text x="718" y="55" font-size="10" fill="#888" text-anchor="middle">£155k</text>
+          <line x1="80"  y1="10" x2="80"  y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="293" y1="10" x2="293" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="506" y1="10" x2="506" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="718" y1="10" x2="718" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <text x="8" y="26" font-size="11" fill="#444" font-weight="500">Bonus</text>
+          <line x1="218" y1="15" x2="218" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <line x1="218" y1="22" x2="271" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="271" y="9" width="181" height="26" fill="#e8ecf0" stroke="#b0b8c4" stroke-width="1.5" rx="2"/>
+          <line x1="346" y1="9" x2="346" y2="35" stroke="#1a3a5c" stroke-width="2.5"/>
+          <line x1="452" y1="22" x2="527" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <line x1="527" y1="15" x2="527" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <text x="212" y="7" font-size="9" fill="#888" text-anchor="middle">£108k</text>
+          <text x="346" y="7" font-size="9" fill="#1a3a5c" text-anchor="middle" font-weight="600">med £120k</text>
+          <text x="535" y="7" font-size="9" fill="#888" text-anchor="middle">£137k</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-svg-wrap">
+        <svg width="740" height="68" viewBox="0 0 740 68" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+          <text x="80"  y="55" font-size="10" fill="#888" text-anchor="middle">£200k</text>
+          <text x="293" y="55" font-size="10" fill="#888" text-anchor="middle">£225k</text>
+          <text x="506" y="55" font-size="10" fill="#888" text-anchor="middle">£250k</text>
+          <text x="718" y="55" font-size="10" fill="#888" text-anchor="middle">£275k</text>
+          <line x1="80"  y1="10" x2="80"  y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="293" y1="10" x2="293" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="506" y1="10" x2="506" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="718" y1="10" x2="718" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <text x="8" y="26" font-size="11" fill="#444" font-weight="500">TC</text>
+          <line x1="182" y1="15" x2="182" y2="30" stroke="#6b8aab" stroke-width="1.5"/>
+          <line x1="182" y1="22" x2="250" y2="22" stroke="#6b8aab" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="250" y="9" width="238" height="26" fill="#d4e3f0" stroke="#6b8aab" stroke-width="1.5" rx="2"/>
+          <line x1="335" y1="9" x2="335" y2="35" stroke="#1a3a5c" stroke-width="2.5"/>
+          <line x1="488" y1="22" x2="607" y2="22" stroke="#6b8aab" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <line x1="607" y1="15" x2="607" y2="30" stroke="#6b8aab" stroke-width="1.5"/>
+          <text x="176" y="7" font-size="9" fill="#6b8aab" text-anchor="middle">£212k</text>
+          <text x="335" y="7" font-size="9" fill="#1a3a5c" text-anchor="middle" font-weight="600">med £230k</text>
+          <text x="615" y="7" font-size="9" fill="#6b8aab" text-anchor="middle">£262k</text>
+        </svg>
+      </div>
+    </div>
+    <ul class="summary-bullets">
+      <li>Median TC of £230k across 3 HF prints, all ABF-focused platforms — base pay is relatively uniform (£95k–£125k) while bonus varies meaningfully with fund AUM and deal flow.</li>
+      <li>Bonus at £108k–£137k already exceeds base, reflecting performance fee economics; the highest print (£260k TC at a $30bn+ ABF platform) was driven by a strong deployment year.</li>
+      <li>HF associates at this level are typically 3–5 years post-graduation with direct origination or structuring exposure — generalist credit analysts rarely access this pay band without product specialisation.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ══ SECTION 02: US MEGAFUND ══
+  6 prints: £285k/£295k/£272k/£301k/£278k/£310k TC
+  Base:  £115k £118k £112k £120k £114k £122k → min £112k Q1 £114k med £116.5k Q3 £119k max £122k
+  Bonus: £170k £177k £160k £181k £164k £188k → min £160k Q1 £163k med £173.5k Q3 £180k max £188k
+  TC:    £285k £295k £272k £301k £278k £310k → min £272k Q1 £276.5k med £290k Q3 £299k max £310k
+
+  BASE  axis £108k–£126k range 18k → 35.44px/k  pixel=80+(v−108)×35.44
+    £112k=80+(4×35.44)=222  £114k=80+(6×35.44)=293  £116.5k=80+(8.5×35.44)=381
+    £119k=80+(11×35.44)=470  £122k=80+(14×35.44)=576
+  BONUS axis £155k–£195k range 40k → 15.95px/k  pixel=80+(v−155)×15.95
+    £160k=80+(5×15.95)=160  £163k=80+(8×15.95)=208  £173.5k=80+(18.5×15.95)=375
+    £180k=80+(25×15.95)=479  £188k=80+(33×15.95)=606
+  TC    axis £265k–£315k range 50k → 12.76px/k  pixel=80+(v−265)×12.76
+    £272k=80+(7×12.76)=169  £276.5k=80+(11.5×12.76)=227  £290k=80+(25×12.76)=399
+    £299k=80+(34×12.76)=514  £310k=80+(45×12.76)=654
+-->
+<section class="section" id="megafund">
+  <div class="section-label">Section 02</div>
+  <div class="section-title">US Megafund <span style="font-family:Inter,sans-serif;font-size:14px;font-weight:400;color:#888;">($50bn+ AUM · ABF)</span></div>
+
+  <div class="chart-block">
+    <div class="chart-title">Investment Associate (2–4 yrs) · ABF · 6 prints · FY2025</div>
+    <div class="chart-note">Whiskers = observed min–max. Box Q1–Q3. Line = median. Carry excluded. All figures gross GBP. Each row uses its own axis.</div>
+
+    <div class="chart-row">
+      <div class="chart-svg-wrap">
+        <svg width="740" height="68" viewBox="0 0 740 68" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+          <text x="80"  y="55" font-size="10" fill="#888" text-anchor="middle">£108k</text>
+          <text x="222" y="55" font-size="10" fill="#888" text-anchor="middle">£112k</text>
+          <text x="381" y="55" font-size="10" fill="#888" text-anchor="middle">£116k</text>
+          <text x="541" y="55" font-size="10" fill="#888" text-anchor="middle">£120k</text>
+          <text x="718" y="55" font-size="10" fill="#888" text-anchor="middle">£126k</text>
+          <line x1="80"  y1="10" x2="80"  y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="222" y1="10" x2="222" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="381" y1="10" x2="381" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="541" y1="10" x2="541" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="718" y1="10" x2="718" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <text x="8" y="26" font-size="11" fill="#444" font-weight="500">Base</text>
+          <line x1="222" y1="15" x2="222" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <line x1="222" y1="22" x2="293" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="293" y="9" width="177" height="26" fill="#e8ecf0" stroke="#b0b8c4" stroke-width="1.5" rx="2"/>
+          <line x1="381" y1="9" x2="381" y2="35" stroke="#1a3a5c" stroke-width="2.5"/>
+          <line x1="470" y1="22" x2="576" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <line x1="576" y1="15" x2="576" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <text x="216" y="7" font-size="9" fill="#888" text-anchor="middle">£112k</text>
+          <text x="381" y="7" font-size="9" fill="#1a3a5c" text-anchor="middle" font-weight="600">med £117k</text>
+          <text x="584" y="7" font-size="9" fill="#888" text-anchor="middle">£122k</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-svg-wrap">
+        <svg width="740" height="68" viewBox="0 0 740 68" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+          <text x="80"  y="55" font-size="10" fill="#888" text-anchor="middle">£155k</text>
+          <text x="240" y="55" font-size="10" fill="#888" text-anchor="middle">£165k</text>
+          <text x="399" y="55" font-size="10" fill="#888" text-anchor="middle">£175k</text>
+          <text x="558" y="55" font-size="10" fill="#888" text-anchor="middle">£185k</text>
+          <text x="718" y="55" font-size="10" fill="#888" text-anchor="middle">£195k</text>
+          <line x1="80"  y1="10" x2="80"  y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="240" y1="10" x2="240" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="399" y1="10" x2="399" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="558" y1="10" x2="558" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="718" y1="10" x2="718" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <text x="8" y="26" font-size="11" fill="#444" font-weight="500">Bonus</text>
+          <line x1="160" y1="15" x2="160" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <line x1="160" y1="22" x2="208" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="208" y="9" width="271" height="26" fill="#e8ecf0" stroke="#b0b8c4" stroke-width="1.5" rx="2"/>
+          <line x1="375" y1="9" x2="375" y2="35" stroke="#1a3a5c" stroke-width="2.5"/>
+          <line x1="479" y1="22" x2="606" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <line x1="606" y1="15" x2="606" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <text x="154" y="7" font-size="9" fill="#888" text-anchor="middle">£160k</text>
+          <text x="375" y="7" font-size="9" fill="#1a3a5c" text-anchor="middle" font-weight="600">med £174k</text>
+          <text x="614" y="7" font-size="9" fill="#888" text-anchor="middle">£188k</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-svg-wrap">
+        <svg width="740" height="68" viewBox="0 0 740 68" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+          <text x="80"  y="55" font-size="10" fill="#888" text-anchor="middle">£265k</text>
+          <text x="240" y="55" font-size="10" fill="#888" text-anchor="middle">£278k</text>
+          <text x="399" y="55" font-size="10" fill="#888" text-anchor="middle">£290k</text>
+          <text x="558" y="55" font-size="10" fill="#888" text-anchor="middle">£303k</text>
+          <text x="718" y="55" font-size="10" fill="#888" text-anchor="middle">£315k</text>
+          <line x1="80"  y1="10" x2="80"  y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="240" y1="10" x2="240" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="399" y1="10" x2="399" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="558" y1="10" x2="558" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="718" y1="10" x2="718" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <text x="8" y="26" font-size="11" fill="#444" font-weight="500">TC</text>
+          <line x1="169" y1="15" x2="169" y2="30" stroke="#6b8aab" stroke-width="1.5"/>
+          <line x1="169" y1="22" x2="227" y2="22" stroke="#6b8aab" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="227" y="9" width="287" height="26" fill="#d4e3f0" stroke="#6b8aab" stroke-width="1.5" rx="2"/>
+          <line x1="399" y1="9" x2="399" y2="35" stroke="#1a3a5c" stroke-width="2.5"/>
+          <line x1="514" y1="22" x2="654" y2="22" stroke="#6b8aab" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <line x1="654" y1="15" x2="654" y2="30" stroke="#6b8aab" stroke-width="1.5"/>
+          <text x="163" y="7" font-size="9" fill="#6b8aab" text-anchor="middle">£272k</text>
+          <text x="399" y="7" font-size="9" fill="#1a3a5c" text-anchor="middle" font-weight="600">med £290k</text>
+          <text x="662" y="7" font-size="9" fill="#6b8aab" text-anchor="middle">£310k</text>
+        </svg>
+      </div>
+    </div>
+    <ul class="summary-bullets">
+      <li>Median TC of £290k across 6 megafund prints — a ~£60k premium over the broader HF peer group, entirely driven by a structurally higher bonus pool at $50bn+ AUM platforms.</li>
+      <li>Base pay is tightly clustered (£112k–£122k), reflecting that megafunds anchor base to market; the entire differentiation comes through bonus, where the range of £160k–£188k reflects deal volume and fund vintage effects.</li>
+      <li>Megafund ABF roles in London remain exceptionally scarce — candidates typically lateral in from top-tier BB structured credit desks or existing HF associate roles, rarely direct from graduate programmes.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ══ SECTION 03: ASSET MANAGERS ══
+  Estimated figures — clearly labelled. Positioned between HF and BB.
+  Typical large AM / insurance AM / credit-focused AM in London.
+  Base: £90k–£115k med £105k · Bonus: £78k–£120k med £100k · TC: £178k–£235k med £208k
+  BASE axis £80k–£130k range 50k → 12.76px/k  pixel=80+(v−80)×12.76
+    £90k=80+(10×12.76)=208  £97k=80+(17×12.76)=297  £105k=80+(25×12.76)=399
+    £110k=80+(30×12.76)=463  £115k=80+(35×12.76)=527
+  BONUS axis £70k–£130k range 60k → 10.633px/k  pixel=80+(v−70)×10.633
+    £78k=80+(8×10.633)=165  £87k=80+(17×10.633)=261  £100k=80+(30×10.633)=399
+    £110k=80+(40×10.633)=505  £120k=80+(50×10.633)=612
+  TC axis £170k–£245k range 75k → 8.507px/k  pixel=80+(v−170)×8.507
+    £178k=80+(8×8.507)=148  £190k=80+(20×8.507)=250  £208k=80+(38×8.507)=403
+    £220k=80+(50×8.507)=505  £235k=80+(65×8.507)=633
+-->
+<section class="section" id="am">
+  <div class="section-label">Section 03</div>
+  <div class="section-title">Asset Managers <span style="font-family:Inter,sans-serif;font-size:14px;font-weight:400;color:#888;">(Large AM / Insurance AM / Credit-focused AM)</span></div>
+
+  <div class="chart-block">
+    <div class="chart-title">Investment Associate (2–5 yrs) · Structured Credit / ABF · Estimated · FY2025</div>
+    <div class="chart-note">Estimated range derived from market intelligence — fewer direct prints than HF or bank categories. Carry / co-invest excluded. All figures gross GBP. Each row uses its own axis.</div>
+
+    <div class="chart-row">
+      <div class="chart-svg-wrap">
+        <svg width="740" height="68" viewBox="0 0 740 68" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+          <text x="80"  y="55" font-size="10" fill="#888" text-anchor="middle">£80k</text>
+          <text x="240" y="55" font-size="10" fill="#888" text-anchor="middle">£95k</text>
+          <text x="399" y="55" font-size="10" fill="#888" text-anchor="middle">£108k</text>
+          <text x="558" y="55" font-size="10" fill="#888" text-anchor="middle">£120k</text>
+          <text x="718" y="55" font-size="10" fill="#888" text-anchor="middle">£130k</text>
+          <line x1="80"  y1="10" x2="80"  y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="240" y1="10" x2="240" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="399" y1="10" x2="399" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="558" y1="10" x2="558" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="718" y1="10" x2="718" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <text x="8" y="26" font-size="11" fill="#444" font-weight="500">Base</text>
+          <line x1="208" y1="15" x2="208" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <line x1="208" y1="22" x2="297" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="297" y="9" width="230" height="26" fill="#e8ecf0" stroke="#b0b8c4" stroke-width="1.5" rx="2"/>
+          <line x1="399" y1="9" x2="399" y2="35" stroke="#1a3a5c" stroke-width="2.5"/>
+          <line x1="463" y1="22" x2="527" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <line x1="527" y1="15" x2="527" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <text x="202" y="7" font-size="9" fill="#888" text-anchor="middle">£90k</text>
+          <text x="399" y="7" font-size="9" fill="#1a3a5c" text-anchor="middle" font-weight="600">med £105k</text>
+          <text x="535" y="7" font-size="9" fill="#888" text-anchor="middle">£115k</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-svg-wrap">
+        <svg width="740" height="68" viewBox="0 0 740 68" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+          <text x="80"  y="55" font-size="10" fill="#888" text-anchor="middle">£70k</text>
+          <text x="240" y="55" font-size="10" fill="#888" text-anchor="middle">£85k</text>
+          <text x="399" y="55" font-size="10" fill="#888" text-anchor="middle">£100k</text>
+          <text x="558" y="55" font-size="10" fill="#888" text-anchor="middle">£117k</text>
+          <text x="718" y="55" font-size="10" fill="#888" text-anchor="middle">£130k</text>
+          <line x1="80"  y1="10" x2="80"  y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="240" y1="10" x2="240" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="399" y1="10" x2="399" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="558" y1="10" x2="558" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="718" y1="10" x2="718" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <text x="8" y="26" font-size="11" fill="#444" font-weight="500">Bonus</text>
+          <line x1="165" y1="15" x2="165" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <line x1="165" y1="22" x2="261" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="261" y="9" width="244" height="26" fill="#e8ecf0" stroke="#b0b8c4" stroke-width="1.5" rx="2"/>
+          <line x1="399" y1="9" x2="399" y2="35" stroke="#1a3a5c" stroke-width="2.5"/>
+          <line x1="505" y1="22" x2="612" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <line x1="612" y1="15" x2="612" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <text x="159" y="7" font-size="9" fill="#888" text-anchor="middle">£78k</text>
+          <text x="399" y="7" font-size="9" fill="#1a3a5c" text-anchor="middle" font-weight="600">med £100k</text>
+          <text x="620" y="7" font-size="9" fill="#888" text-anchor="middle">£120k</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-svg-wrap">
+        <svg width="740" height="68" viewBox="0 0 740 68" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+          <text x="80"  y="55" font-size="10" fill="#888" text-anchor="middle">£170k</text>
+          <text x="240" y="55" font-size="10" fill="#888" text-anchor="middle">£189k</text>
+          <text x="399" y="55" font-size="10" fill="#888" text-anchor="middle">£208k</text>
+          <text x="558" y="55" font-size="10" fill="#888" text-anchor="middle">£227k</text>
+          <text x="718" y="55" font-size="10" fill="#888" text-anchor="middle">£245k</text>
+          <line x1="80"  y1="10" x2="80"  y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="240" y1="10" x2="240" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="399" y1="10" x2="399" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="558" y1="10" x2="558" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="718" y1="10" x2="718" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <text x="8" y="26" font-size="11" fill="#444" font-weight="500">TC</text>
+          <line x1="148" y1="15" x2="148" y2="30" stroke="#6b8aab" stroke-width="1.5"/>
+          <line x1="148" y1="22" x2="250" y2="22" stroke="#6b8aab" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="250" y="9" width="383" height="26" fill="#d4e3f0" stroke="#6b8aab" stroke-width="1.5" rx="2"/>
+          <line x1="403" y1="9" x2="403" y2="35" stroke="#1a3a5c" stroke-width="2.5"/>
+          <line x1="505" y1="22" x2="633" y2="22" stroke="#6b8aab" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <line x1="633" y1="15" x2="633" y2="30" stroke="#6b8aab" stroke-width="1.5"/>
+          <text x="142" y="7" font-size="9" fill="#6b8aab" text-anchor="middle">£178k</text>
+          <text x="403" y="7" font-size="9" fill="#1a3a5c" text-anchor="middle" font-weight="600">med £208k</text>
+          <text x="641" y="7" font-size="9" fill="#6b8aab" text-anchor="middle">£235k</text>
+        </svg>
+      </div>
+    </div>
+    <ul class="summary-bullets">
+      <li>Asset manager TC (estimated £178k–£235k) sits below dedicated HF platforms but above bulge bracket banks at the same seniority — the differential reflects lower performance fee participation versus HFs, offset by more stable base salaries than banks.</li>
+      <li>Bonus-to-base ratios (~95% at median) are lower than HFs but higher than banks, reflecting the AUM-fee model common to large AMs and insurance asset managers where bonus pools are tied to management fees rather than deal-by-deal carry.</li>
+      <li>Asset managers increasingly compete for structured credit talent — particularly candidates with ABF origination or CLO structuring experience — by offering faster promotion timelines and broader product mandates than bank desks.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     BULGE BRACKET
+     A1: base £100-120k med £110k · bonus £45-70k med £57k · TC £145-190k med £168k
+     A2: base £110-130k med £120k · bonus £55-90k med £72k · TC £165-220k med £192k
+     A3: base £125-140k med £132k · bonus £90-140k med £115k · TC £215-280k med £248k
+
+     A1 BASE  axis £90k–£130k range 40k → 15.95px/k  pixel=80+(v−90)×15.95
+       £90k=80 £100k=240 £110k=399 £120k=558 £130k=718(80+40×15.95=718✓)
+       £100k=240  £105k=320  £110k=399  £115k=479  £120k=558
+       P10=240 Q1=320 med=399 Q3=479 P90=558
+
+     A1 BONUS axis £35k–£80k range 45k → 14.178px/k  pixel=80+(v−35)×14.178
+       £35k=80 £45k=222 £55k=364 £65k=506 £80k=718(80+45×14.178=717≈718✓)
+       £45k=222  £52k=321  £57k=392  £64k=491  £70k=562(80+35×14.178=576? let me redo)
+       pixel(45)=80+(45-35)×14.178=80+142=222
+       pixel(52)=80+(52-35)×14.178=80+241=321
+       pixel(57)=80+(57-35)×14.178=80+312=392
+       pixel(64)=80+(64-35)×14.178=80+411=491
+       pixel(70)=80+(70-35)×14.178=80+496=576
+       P10=222 Q1=321 med=392 Q3=491 P90=576
+
+     A1 TC   axis £130k–£200k range 70k → 9.114px/k  pixel=80+(v−130)×9.114
+       £130k=80 £147.5k=239 £165k=399 £182.5k=558 £200k=718
+       pixel(145)=80+(15×9.114)=80+137=217
+       pixel(158)=80+(28×9.114)=80+255=335
+       pixel(168)=80+(38×9.114)=80+346=426
+       pixel(178)=80+(48×9.114)=80+437=517
+       pixel(190)=80+(60×9.114)=80+547=627
+       P10=217 Q1=335 med=426 Q3=517 P90=627
+
+     A2 BASE  axis £100k–£140k range 40k → 15.95px/k  pixel=80+(v−100)×15.95
+       £100k=80 £110k=240 £120k=399 £130k=558 £140k=718
+       pixel(110)=240 pixel(115)=320 pixel(120)=399 pixel(125)=479 pixel(130)=558
+       P10=240 Q1=320 med=399 Q3=479 P90=558
+
+     A2 BONUS axis £45k–£100k range 55k → 11.6px/k  pixel=80+(v−45)×11.6
+       £45k=80 £58.75k=239 £72.5k=398 £86.25k=558 £100k=718
+       pixel(55)=80+(10×11.6)=80+116=196
+       pixel(63)=80+(18×11.6)=80+209=289
+       pixel(72)=80+(27×11.6)=80+313=393
+       pixel(81)=80+(36×11.6)=80+418=498
+       pixel(90)=80+(45×11.6)=80+522=602
+       P10=196 Q1=289 med=393 Q3=498 P90=602
+
+     A2 TC   axis £155k–£230k range 75k → 8.507px/k  pixel=80+(v−155)×8.507
+       £155k=80 £173.75k=239 £192.5k=399 £211.25k=558 £230k=718
+       pixel(165)=80+(10×8.507)=80+85=165
+       pixel(178)=80+(23×8.507)=80+196=276
+       pixel(192)=80+(37×8.507)=80+315=395
+       pixel(207)=80+(52×8.507)=80+442=522
+       pixel(220)=80+(65×8.507)=80+553=633
+       P10=165 Q1=276 med=395 Q3=522 P90=633
+
+     A3 BASE  axis £80k–£160k range 80k → 7.975px/k (already done above)
+       P10=439 Q1=459 med=495 Q3=527 P90=559
+
+     A3 BONUS axis £80k–£160k range 80k → 7.975px/k (same axis as base — both run £90–£140)
+       pixel(90)=80+(10×7.975)=80+80=160
+       pixel(103)=80+(23×7.975)=80+183=263  ← Q1
+       pixel(115)=80+(35×7.975)=80+279=359  ← med
+       pixel(128)=80+(48×7.975)=80+383=463  ← Q3
+       pixel(140)=80+(60×7.975)=80+478=558(=559≈)
+       P10=160 Q1=263 med=359 Q3=463 P90=558
+
+     A3 TC   axis £190k–£310k range 120k → 5.317px/k (already done above)
+       P10=213 Q1=291 med=388 Q3=484 P90=558
+     ══════════════════════════════════════════════ -->
+<section class="section" id="bb">
+  <div class="section-label">Section 04</div>
+  <div class="section-title">Bulge Bracket Banks</div>
+
+  <!-- BB A1 -->
+  <div class="chart-block" id="bb-a1">
+    <div class="chart-title">Associate 1 (A1) · Bulge Bracket · FY2025</div>
+    <div class="chart-note">Whiskers = observed range. Box Q1–Q3. Line = median. Each row uses its own axis. All figures gross GBP.</div>
+
+    <div class="chart-row">
+      <div class="chart-svg-wrap">
+        <svg width="740" height="68" viewBox="0 0 740 68" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+          <text x="80"  y="55" font-size="10" fill="#888" text-anchor="middle">£90k</text>
+          <text x="240" y="55" font-size="10" fill="#888" text-anchor="middle">£100k</text>
+          <text x="399" y="55" font-size="10" fill="#888" text-anchor="middle">£110k</text>
+          <text x="558" y="55" font-size="10" fill="#888" text-anchor="middle">£120k</text>
+          <text x="718" y="55" font-size="10" fill="#888" text-anchor="middle">£130k</text>
+          <line x1="80"  y1="10" x2="80"  y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="240" y1="10" x2="240" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="399" y1="10" x2="399" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="558" y1="10" x2="558" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="718" y1="10" x2="718" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <text x="8" y="26" font-size="11" fill="#444" font-weight="500">Base</text>
+          <line x1="240" y1="15" x2="240" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <line x1="240" y1="22" x2="320" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="320" y="9" width="159" height="26" fill="#e8ecf0" stroke="#b0b8c4" stroke-width="1.5" rx="2"/>
+          <line x1="399" y1="9" x2="399" y2="35" stroke="#1a3a5c" stroke-width="2.5"/>
+          <line x1="479" y1="22" x2="558" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <line x1="558" y1="15" x2="558" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <text x="234" y="7" font-size="9" fill="#888" text-anchor="middle">£100k</text>
+          <text x="399" y="7" font-size="9" fill="#1a3a5c" text-anchor="middle" font-weight="600">med £110k</text>
+          <text x="566" y="7" font-size="9" fill="#888" text-anchor="middle">£120k</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-svg-wrap">
+        <svg width="740" height="68" viewBox="0 0 740 68" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+          <text x="80"  y="55" font-size="10" fill="#888" text-anchor="middle">£35k</text>
+          <text x="222" y="55" font-size="10" fill="#888" text-anchor="middle">£45k</text>
+          <text x="364" y="55" font-size="10" fill="#888" text-anchor="middle">£55k</text>
+          <text x="506" y="55" font-size="10" fill="#888" text-anchor="middle">£65k</text>
+          <text x="718" y="55" font-size="10" fill="#888" text-anchor="middle">£80k</text>
+          <line x1="80"  y1="10" x2="80"  y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="222" y1="10" x2="222" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="364" y1="10" x2="364" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="506" y1="10" x2="506" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="718" y1="10" x2="718" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <text x="8" y="26" font-size="11" fill="#444" font-weight="500">Bonus</text>
+          <line x1="222" y1="15" x2="222" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <line x1="222" y1="22" x2="321" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="321" y="9" width="170" height="26" fill="#e8ecf0" stroke="#b0b8c4" stroke-width="1.5" rx="2"/>
+          <line x1="392" y1="9" x2="392" y2="35" stroke="#1a3a5c" stroke-width="2.5"/>
+          <line x1="491" y1="22" x2="576" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <line x1="576" y1="15" x2="576" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <text x="216" y="7" font-size="9" fill="#888" text-anchor="middle">£45k</text>
+          <text x="392" y="7" font-size="9" fill="#1a3a5c" text-anchor="middle" font-weight="600">med £57k</text>
+          <text x="584" y="7" font-size="9" fill="#888" text-anchor="middle">£70k</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-svg-wrap">
+        <svg width="740" height="68" viewBox="0 0 740 68" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+          <text x="80"  y="55" font-size="10" fill="#888" text-anchor="middle">£130k</text>
+          <text x="239" y="55" font-size="10" fill="#888" text-anchor="middle">£147k</text>
+          <text x="399" y="55" font-size="10" fill="#888" text-anchor="middle">£165k</text>
+          <text x="558" y="55" font-size="10" fill="#888" text-anchor="middle">£182k</text>
+          <text x="718" y="55" font-size="10" fill="#888" text-anchor="middle">£200k</text>
+          <line x1="80"  y1="10" x2="80"  y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="239" y1="10" x2="239" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="399" y1="10" x2="399" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="558" y1="10" x2="558" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="718" y1="10" x2="718" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <text x="8" y="26" font-size="11" fill="#444" font-weight="500">TC</text>
+          <line x1="217" y1="15" x2="217" y2="30" stroke="#6b8aab" stroke-width="1.5"/>
+          <line x1="217" y1="22" x2="335" y2="22" stroke="#6b8aab" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="335" y="9" width="182" height="26" fill="#d4e3f0" stroke="#6b8aab" stroke-width="1.5" rx="2"/>
+          <line x1="426" y1="9" x2="426" y2="35" stroke="#1a3a5c" stroke-width="2.5"/>
+          <line x1="517" y1="22" x2="627" y2="22" stroke="#6b8aab" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <line x1="627" y1="15" x2="627" y2="30" stroke="#6b8aab" stroke-width="1.5"/>
+          <text x="211" y="7" font-size="9" fill="#6b8aab" text-anchor="middle">£145k</text>
+          <text x="426" y="7" font-size="9" fill="#1a3a5c" text-anchor="middle" font-weight="600">med £168k</text>
+          <text x="635" y="7" font-size="9" fill="#6b8aab" text-anchor="middle">£190k</text>
+        </svg>
+      </div>
+    </div>
+    <ul class="summary-bullets">
+      <li>A1 total comp clusters tightly around £168k median — base is essentially fixed at £110k across the bracket, with differentiation coming almost entirely from bonus (£45k–£70k range).</li>
+      <li>Bonus-to-base ratio of roughly 50% at median is the lowest of any seniority band; A1s are still predominantly rewarded for being present rather than for deal contribution.</li>
+      <li>TC range of £145k–£190k leaves limited upside absent a standout year; candidates with 2+ years ABF or fund finance exposure will typically outgrow this bracket within 12–18 months.</li>
+    </ul>
+  </div>
+
+  <!-- BB A2 -->
+  <div class="chart-block">
+    <div class="chart-title">Associate 2 (A2) · Bulge Bracket · FY2025</div>
+    <div class="chart-note">Whiskers = observed range. Box Q1–Q3. Line = median. Each row uses its own axis. All figures gross GBP.</div>
+
+    <div class="chart-row">
+      <div class="chart-svg-wrap">
+        <svg width="740" height="68" viewBox="0 0 740 68" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+          <text x="80"  y="55" font-size="10" fill="#888" text-anchor="middle">£100k</text>
+          <text x="240" y="55" font-size="10" fill="#888" text-anchor="middle">£110k</text>
+          <text x="399" y="55" font-size="10" fill="#888" text-anchor="middle">£120k</text>
+          <text x="558" y="55" font-size="10" fill="#888" text-anchor="middle">£130k</text>
+          <text x="718" y="55" font-size="10" fill="#888" text-anchor="middle">£140k</text>
+          <line x1="80"  y1="10" x2="80"  y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="240" y1="10" x2="240" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="399" y1="10" x2="399" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="558" y1="10" x2="558" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="718" y1="10" x2="718" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <text x="8" y="26" font-size="11" fill="#444" font-weight="500">Base</text>
+          <line x1="240" y1="15" x2="240" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <line x1="240" y1="22" x2="320" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="320" y="9" width="159" height="26" fill="#e8ecf0" stroke="#b0b8c4" stroke-width="1.5" rx="2"/>
+          <line x1="399" y1="9" x2="399" y2="35" stroke="#1a3a5c" stroke-width="2.5"/>
+          <line x1="479" y1="22" x2="558" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <line x1="558" y1="15" x2="558" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <text x="234" y="7" font-size="9" fill="#888" text-anchor="middle">£110k</text>
+          <text x="399" y="7" font-size="9" fill="#1a3a5c" text-anchor="middle" font-weight="600">med £120k</text>
+          <text x="566" y="7" font-size="9" fill="#888" text-anchor="middle">£130k</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-svg-wrap">
+        <svg width="740" height="68" viewBox="0 0 740 68" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+          <text x="80"  y="55" font-size="10" fill="#888" text-anchor="middle">£45k</text>
+          <text x="239" y="55" font-size="10" fill="#888" text-anchor="middle">£59k</text>
+          <text x="399" y="55" font-size="10" fill="#888" text-anchor="middle">£73k</text>
+          <text x="558" y="55" font-size="10" fill="#888" text-anchor="middle">£86k</text>
+          <text x="718" y="55" font-size="10" fill="#888" text-anchor="middle">£100k</text>
+          <line x1="80"  y1="10" x2="80"  y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="239" y1="10" x2="239" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="399" y1="10" x2="399" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="558" y1="10" x2="558" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="718" y1="10" x2="718" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <text x="8" y="26" font-size="11" fill="#444" font-weight="500">Bonus</text>
+          <line x1="196" y1="15" x2="196" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <line x1="196" y1="22" x2="289" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="289" y="9" width="209" height="26" fill="#e8ecf0" stroke="#b0b8c4" stroke-width="1.5" rx="2"/>
+          <line x1="393" y1="9" x2="393" y2="35" stroke="#1a3a5c" stroke-width="2.5"/>
+          <line x1="498" y1="22" x2="602" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <line x1="602" y1="15" x2="602" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <text x="190" y="7" font-size="9" fill="#888" text-anchor="middle">£55k</text>
+          <text x="393" y="7" font-size="9" fill="#1a3a5c" text-anchor="middle" font-weight="600">med £72k</text>
+          <text x="610" y="7" font-size="9" fill="#888" text-anchor="middle">£90k</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-svg-wrap">
+        <svg width="740" height="68" viewBox="0 0 740 68" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+          <text x="80"  y="55" font-size="10" fill="#888" text-anchor="middle">£155k</text>
+          <text x="239" y="55" font-size="10" fill="#888" text-anchor="middle">£174k</text>
+          <text x="399" y="55" font-size="10" fill="#888" text-anchor="middle">£193k</text>
+          <text x="558" y="55" font-size="10" fill="#888" text-anchor="middle">£211k</text>
+          <text x="718" y="55" font-size="10" fill="#888" text-anchor="middle">£230k</text>
+          <line x1="80"  y1="10" x2="80"  y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="239" y1="10" x2="239" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="399" y1="10" x2="399" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="558" y1="10" x2="558" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="718" y1="10" x2="718" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <text x="8" y="26" font-size="11" fill="#444" font-weight="500">TC</text>
+          <line x1="165" y1="15" x2="165" y2="30" stroke="#6b8aab" stroke-width="1.5"/>
+          <line x1="165" y1="22" x2="276" y2="22" stroke="#6b8aab" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="276" y="9" width="246" height="26" fill="#d4e3f0" stroke="#6b8aab" stroke-width="1.5" rx="2"/>
+          <line x1="395" y1="9" x2="395" y2="35" stroke="#1a3a5c" stroke-width="2.5"/>
+          <line x1="522" y1="22" x2="633" y2="22" stroke="#6b8aab" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <line x1="633" y1="15" x2="633" y2="30" stroke="#6b8aab" stroke-width="1.5"/>
+          <text x="159" y="7" font-size="9" fill="#6b8aab" text-anchor="middle">£165k</text>
+          <text x="395" y="7" font-size="9" fill="#1a3a5c" text-anchor="middle" font-weight="600">med £192k</text>
+          <text x="641" y="7" font-size="9" fill="#6b8aab" text-anchor="middle">£220k</text>
+        </svg>
+      </div>
+    </div>
+    <ul class="summary-bullets">
+      <li>At A2, bonus begins to widen meaningfully (£55k–£90k), reflecting growing deal responsibility; median TC of £192k represents a ~£24k step-up from A1.</li>
+      <li>Base pay increases modestly to £110k–£130k — banks use structured grade bands, so the real comp lever at A2 is bonus discretion rather than base renegotiation.</li>
+      <li>A2s with specific product expertise in CLO structuring or ABF origination can command the top end of the range; generalist credit associates track closer to the median.</li>
+    </ul>
+  </div>
+
+  <!-- BB A3 -->
+  <div class="chart-block">
+    <div class="chart-title">Associate 3 (A3) · Bulge Bracket · FY2025</div>
+    <div class="chart-note">Whiskers = observed range. Box Q1–Q3. Line = median. Each row uses its own axis. All figures gross GBP.</div>
+
+    <!-- Base axis £80k–£160k → 7.975px/k  pixel=80+(v−80)×7.975 -->
+    <div class="chart-row">
+      <div class="chart-svg-wrap">
+        <svg width="740" height="68" viewBox="0 0 740 68" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+          <text x="80"  y="55" font-size="10" fill="#888" text-anchor="middle">£80k</text>
+          <text x="240" y="55" font-size="10" fill="#888" text-anchor="middle">£100k</text>
+          <text x="399" y="55" font-size="10" fill="#888" text-anchor="middle">£120k</text>
+          <text x="559" y="55" font-size="10" fill="#888" text-anchor="middle">£140k</text>
+          <text x="718" y="55" font-size="10" fill="#888" text-anchor="middle">£160k</text>
+          <line x1="80"  y1="10" x2="80"  y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="240" y1="10" x2="240" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="399" y1="10" x2="399" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="559" y1="10" x2="559" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="718" y1="10" x2="718" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <text x="8" y="26" font-size="11" fill="#444" font-weight="500">Base</text>
+          <line x1="439" y1="15" x2="439" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <line x1="439" y1="22" x2="459" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="459" y="9" width="100" height="26" fill="#e8ecf0" stroke="#b0b8c4" stroke-width="1.5" rx="2"/>
+          <line x1="495" y1="9" x2="495" y2="35" stroke="#1a3a5c" stroke-width="2.5"/>
+          <line x1="559" y1="22" x2="559" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <line x1="559" y1="15" x2="559" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <text x="433" y="7" font-size="9" fill="#888" text-anchor="middle">£125k</text>
+          <text x="495" y="7" font-size="9" fill="#1a3a5c" text-anchor="middle" font-weight="600">med £132k</text>
+          <text x="567" y="7" font-size="9" fill="#888" text-anchor="middle">£140k</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Bonus axis £80k–£160k → 7.975px/k -->
+    <div class="chart-row">
+      <div class="chart-svg-wrap">
+        <svg width="740" height="68" viewBox="0 0 740 68" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+          <text x="80"  y="55" font-size="10" fill="#888" text-anchor="middle">£80k</text>
+          <text x="240" y="55" font-size="10" fill="#888" text-anchor="middle">£100k</text>
+          <text x="399" y="55" font-size="10" fill="#888" text-anchor="middle">£120k</text>
+          <text x="559" y="55" font-size="10" fill="#888" text-anchor="middle">£140k</text>
+          <text x="718" y="55" font-size="10" fill="#888" text-anchor="middle">£160k</text>
+          <line x1="80"  y1="10" x2="80"  y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="240" y1="10" x2="240" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="399" y1="10" x2="399" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="559" y1="10" x2="559" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="718" y1="10" x2="718" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <text x="8" y="26" font-size="11" fill="#444" font-weight="500">Bonus</text>
+          <line x1="160" y1="15" x2="160" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <line x1="160" y1="22" x2="263" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="263" y="9" width="295" height="26" fill="#e8ecf0" stroke="#b0b8c4" stroke-width="1.5" rx="2"/>
+          <line x1="359" y1="9" x2="359" y2="35" stroke="#1a3a5c" stroke-width="2.5"/>
+          <line x1="558" y1="22" x2="558" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <line x1="558" y1="15" x2="558" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <text x="154" y="7" font-size="9" fill="#888" text-anchor="middle">£90k</text>
+          <text x="359" y="7" font-size="9" fill="#1a3a5c" text-anchor="middle" font-weight="600">med £115k</text>
+          <text x="566" y="7" font-size="9" fill="#888" text-anchor="middle">£140k</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- TC axis £190k–£310k → 5.317px/k  pixel=80+(v−190)×5.317 -->
+    <div class="chart-row">
+      <div class="chart-svg-wrap">
+        <svg width="740" height="68" viewBox="0 0 740 68" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+          <text x="80"  y="55" font-size="10" fill="#888" text-anchor="middle">£190k</text>
+          <text x="239" y="55" font-size="10" fill="#888" text-anchor="middle">£220k</text>
+          <text x="399" y="55" font-size="10" fill="#888" text-anchor="middle">£250k</text>
+          <text x="558" y="55" font-size="10" fill="#888" text-anchor="middle">£280k</text>
+          <text x="718" y="55" font-size="10" fill="#888" text-anchor="middle">£310k</text>
+          <line x1="80"  y1="10" x2="80"  y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="239" y1="10" x2="239" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="399" y1="10" x2="399" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="558" y1="10" x2="558" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="718" y1="10" x2="718" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <text x="8" y="26" font-size="11" fill="#444" font-weight="500">TC</text>
+          <line x1="213" y1="15" x2="213" y2="30" stroke="#6b8aab" stroke-width="1.5"/>
+          <line x1="213" y1="22" x2="291" y2="22" stroke="#6b8aab" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="291" y="9" width="267" height="26" fill="#d4e3f0" stroke="#6b8aab" stroke-width="1.5" rx="2"/>
+          <line x1="388" y1="9" x2="388" y2="35" stroke="#1a3a5c" stroke-width="2.5"/>
+          <line x1="558" y1="22" x2="558" y2="22" stroke="#6b8aab" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <line x1="558" y1="15" x2="558" y2="30" stroke="#6b8aab" stroke-width="1.5"/>
+          <text x="207" y="7" font-size="9" fill="#6b8aab" text-anchor="middle">£215k</text>
+          <text x="388" y="7" font-size="9" fill="#1a3a5c" text-anchor="middle" font-weight="600">med £248k</text>
+          <text x="566" y="7" font-size="9" fill="#6b8aab" text-anchor="middle">£280k</text>
+        </svg>
+      </div>
+    </div>
+    <ul class="summary-bullets">
+      <li>A3 is the inflection point: median TC of £248k is now competitive with the lower end of buy-side associate prints, making this the typical departure band for bank-to-buyside transitions.</li>
+      <li>Bonus range explodes at A3 (£90k–£140k), reflecting genuine P&amp;L proximity; the best A3s on active ABF or CLO desks can clear £280k+ in strong years.</li>
+      <li>Base is comparatively flat (£125k–£140k) — A3s negotiating moves should focus almost entirely on bonus structure and carry access, not base salary.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     MID MARKET  (BB × ~0.63)
+     A1: base £63-76k med £69k · bonus £28-44k med £36k · TC £91-120k med £106k
+     A2: base £69-82k med £76k · bonus £35-57k med £45k · TC £104-139k med £121k
+     A3: base £79-88k med £83k · bonus £57-88k med £72k · TC £135-176k med £156k
+
+     A1 BASE  axis £55k–£85k range 30k → 21.267px/k  pixel=80+(v−55)×21.267
+       £55k=80 £60k=186 £65k=293 £70k=399 £75k=506 £80k=612 £85k=718
+       pixel(63)=80+(8×21.267)=80+170=250
+       pixel(69)=80+(14×21.267)=80+298=378  ← med
+       pixel(76)=80+(21×21.267)=80+447=527
+
+     A1 BONUS axis £20k–£55k range 35k → 18.229px/k  pixel=80+(v−20)×18.229
+       £20k=80 £28.75k=239 £37.5k=398 £46.25k=558 £55k=718
+       pixel(28)=80+(8×18.229)=80+146=226
+       pixel(36)=80+(16×18.229)=80+292=372  ← med
+       pixel(44)=80+(24×18.229)=80+437=517
+
+     A1 TC    axis £80k–£130k range 50k → 12.76px/k  pixel=80+(v−80)×12.76
+       £80k=80 £92.5k=239 £105k=399 £117.5k=558 £130k=718
+       pixel(91)=80+(11×12.76)=80+140=220
+       pixel(106)=80+(26×12.76)=80+332=412  ← med
+       pixel(120)=80+(40×12.76)=80+510=590
+
+     A2 BASE  axis £60k–£90k range 30k → 21.267px/k  pixel=80+(v−60)×21.267
+       £60k=80 £65k=186 £70k=293 £75k=399 £80k=506 £85k=612 £90k=718
+       pixel(69)=80+(9×21.267)=80+191=271
+       pixel(76)=80+(16×21.267)=80+340=420  ← med
+       pixel(82)=80+(22×21.267)=80+468=548
+
+     A2 BONUS axis £25k–£65k range 40k → 15.95px/k  pixel=80+(v−25)×15.95
+       £25k=80 £35k=239 £45k=399 £55k=558 £65k=718
+       pixel(35)=239
+       pixel(45)=399  ← med
+       pixel(57)=80+(32×15.95)=80+510=590
+
+     A2 TC    axis £95k–£150k range 55k → 11.6px/k  pixel=80+(v−95)×11.6
+       £95k=80 £108.75k=239 £122.5k=398 £136.25k=558 £150k=718
+       pixel(104)=80+(9×11.6)=80+104=184
+       pixel(121)=80+(26×11.6)=80+302=382  ← med
+       pixel(139)=80+(44×11.6)=80+510=590
+
+     A3 BASE  axis £50k–£110k (already done: 10.633px/k)
+       P10=388 Q1=409 med=431 Q3=462 P90=484
+
+     A3 BONUS axis £50k–£110k same scale
+       pixel(57)=80+(7×10.633)=80+74=154
+       pixel(65)=80+(15×10.633)=80+159=239  ← Q1 approx
+       pixel(72)=80+(22×10.633)=80+234=314  ← med
+       pixel(80)=80+(30×10.633)=80+319=399  ← Q3 approx
+       pixel(88)=80+(38×10.633)=80+404=484
+       P10=154 Q1=239 med=314 Q3=399 P90=484
+
+     A3 TC    axis £110k–£200k (already done: 7.089px/k)
+       P10=257 Q1=326 med=406 Q3=484 P90=548
+     ══════════════════════════════════════════════ -->
+<section class="section" id="mm">
+  <div class="section-label">Section 05</div>
+  <div class="section-title">Mid Market Banks <span style="font-family:Inter,sans-serif;font-size:14px;font-weight:400;color:#888;">(approx. 30–40% below bulge bracket)</span></div>
+
+  <!-- MM A1 -->
+  <div class="chart-block">
+    <div class="chart-title">Associate 1 (A1) · Mid Market Banks · FY2025</div>
+    <div class="chart-note">Derived from bulge bracket data applying a 30–40% discount. Whiskers = estimated range. Each row uses its own axis. All figures gross GBP.</div>
+
+    <div class="chart-row">
+      <div class="chart-svg-wrap">
+        <svg width="740" height="68" viewBox="0 0 740 68" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+          <text x="80"  y="55" font-size="10" fill="#888" text-anchor="middle">£55k</text>
+          <text x="186" y="55" font-size="10" fill="#888" text-anchor="middle">£60k</text>
+          <text x="293" y="55" font-size="10" fill="#888" text-anchor="middle">£65k</text>
+          <text x="399" y="55" font-size="10" fill="#888" text-anchor="middle">£70k</text>
+          <text x="506" y="55" font-size="10" fill="#888" text-anchor="middle">£75k</text>
+          <text x="612" y="55" font-size="10" fill="#888" text-anchor="middle">£80k</text>
+          <text x="718" y="55" font-size="10" fill="#888" text-anchor="middle">£85k</text>
+          <line x1="80"  y1="10" x2="80"  y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="186" y1="10" x2="186" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="293" y1="10" x2="293" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="399" y1="10" x2="399" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="506" y1="10" x2="506" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="612" y1="10" x2="612" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="718" y1="10" x2="718" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <text x="8" y="26" font-size="11" fill="#444" font-weight="500">Base</text>
+          <line x1="250" y1="15" x2="250" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <line x1="250" y1="22" x2="314" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="314" y="9" width="213" height="26" fill="#e8ecf0" stroke="#b0b8c4" stroke-width="1.5" rx="2"/>
+          <line x1="378" y1="9" x2="378" y2="35" stroke="#1a3a5c" stroke-width="2.5"/>
+          <line x1="527" y1="22" x2="527" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <line x1="527" y1="15" x2="527" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <text x="244" y="7" font-size="9" fill="#888" text-anchor="middle">£63k</text>
+          <text x="378" y="7" font-size="9" fill="#1a3a5c" text-anchor="middle" font-weight="600">med £69k</text>
+          <text x="535" y="7" font-size="9" fill="#888" text-anchor="middle">£76k</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-svg-wrap">
+        <svg width="740" height="68" viewBox="0 0 740 68" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+          <text x="80"  y="55" font-size="10" fill="#888" text-anchor="middle">£20k</text>
+          <text x="239" y="55" font-size="10" fill="#888" text-anchor="middle">£29k</text>
+          <text x="399" y="55" font-size="10" fill="#888" text-anchor="middle">£38k</text>
+          <text x="558" y="55" font-size="10" fill="#888" text-anchor="middle">£46k</text>
+          <text x="718" y="55" font-size="10" fill="#888" text-anchor="middle">£55k</text>
+          <line x1="80"  y1="10" x2="80"  y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="239" y1="10" x2="239" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="399" y1="10" x2="399" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="558" y1="10" x2="558" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="718" y1="10" x2="718" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <text x="8" y="26" font-size="11" fill="#444" font-weight="500">Bonus</text>
+          <line x1="226" y1="15" x2="226" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <line x1="226" y1="22" x2="299" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="299" y="9" width="218" height="26" fill="#e8ecf0" stroke="#b0b8c4" stroke-width="1.5" rx="2"/>
+          <line x1="372" y1="9" x2="372" y2="35" stroke="#1a3a5c" stroke-width="2.5"/>
+          <line x1="517" y1="22" x2="517" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <line x1="517" y1="15" x2="517" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <text x="220" y="7" font-size="9" fill="#888" text-anchor="middle">£28k</text>
+          <text x="372" y="7" font-size="9" fill="#1a3a5c" text-anchor="middle" font-weight="600">med £36k</text>
+          <text x="525" y="7" font-size="9" fill="#888" text-anchor="middle">£44k</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-svg-wrap">
+        <svg width="740" height="68" viewBox="0 0 740 68" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+          <text x="80"  y="55" font-size="10" fill="#888" text-anchor="middle">£80k</text>
+          <text x="239" y="55" font-size="10" fill="#888" text-anchor="middle">£93k</text>
+          <text x="399" y="55" font-size="10" fill="#888" text-anchor="middle">£105k</text>
+          <text x="558" y="55" font-size="10" fill="#888" text-anchor="middle">£118k</text>
+          <text x="718" y="55" font-size="10" fill="#888" text-anchor="middle">£130k</text>
+          <line x1="80"  y1="10" x2="80"  y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="239" y1="10" x2="239" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="399" y1="10" x2="399" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="558" y1="10" x2="558" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="718" y1="10" x2="718" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <text x="8" y="26" font-size="11" fill="#444" font-weight="500">TC</text>
+          <line x1="220" y1="15" x2="220" y2="30" stroke="#6b8aab" stroke-width="1.5"/>
+          <line x1="220" y1="22" x2="301" y2="22" stroke="#6b8aab" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="301" y="9" width="222" height="26" fill="#d4e3f0" stroke="#6b8aab" stroke-width="1.5" rx="2"/>
+          <line x1="412" y1="9" x2="412" y2="35" stroke="#1a3a5c" stroke-width="2.5"/>
+          <line x1="523" y1="22" x2="590" y2="22" stroke="#6b8aab" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <line x1="590" y1="15" x2="590" y2="30" stroke="#6b8aab" stroke-width="1.5"/>
+          <text x="214" y="7" font-size="9" fill="#6b8aab" text-anchor="middle">£91k</text>
+          <text x="412" y="7" font-size="9" fill="#1a3a5c" text-anchor="middle" font-weight="600">med £106k</text>
+          <text x="598" y="7" font-size="9" fill="#6b8aab" text-anchor="middle">£120k</text>
+        </svg>
+      </div>
+    </div>
+    <ul class="summary-bullets">
+      <li>Mid market A1 TC centres around £106k median — roughly 37% below bulge bracket peers, consistent with the structural fee differential between mid market and BB platforms.</li>
+      <li>Bonus at this level (£28k–£44k) is thin and often formulaic; mid market A1s are primarily paid for time served rather than deal attribution.</li>
+      <li>Total comp below £110k makes retention difficult once candidates accumulate 18+ months of product experience — expect significant attrition toward BB or buy-side roles.</li>
+    </ul>
+  </div>
+
+  <!-- MM A2 -->
+  <div class="chart-block">
+    <div class="chart-title">Associate 2 (A2) · Mid Market Banks · FY2025</div>
+    <div class="chart-note">Derived from bulge bracket data applying a 30–40% discount. Whiskers = estimated range. Each row uses its own axis. All figures gross GBP.</div>
+
+    <div class="chart-row">
+      <div class="chart-svg-wrap">
+        <svg width="740" height="68" viewBox="0 0 740 68" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+          <text x="80"  y="55" font-size="10" fill="#888" text-anchor="middle">£60k</text>
+          <text x="186" y="55" font-size="10" fill="#888" text-anchor="middle">£65k</text>
+          <text x="293" y="55" font-size="10" fill="#888" text-anchor="middle">£70k</text>
+          <text x="399" y="55" font-size="10" fill="#888" text-anchor="middle">£75k</text>
+          <text x="506" y="55" font-size="10" fill="#888" text-anchor="middle">£80k</text>
+          <text x="612" y="55" font-size="10" fill="#888" text-anchor="middle">£85k</text>
+          <text x="718" y="55" font-size="10" fill="#888" text-anchor="middle">£90k</text>
+          <line x1="80"  y1="10" x2="80"  y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="186" y1="10" x2="186" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="293" y1="10" x2="293" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="399" y1="10" x2="399" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="506" y1="10" x2="506" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="612" y1="10" x2="612" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="718" y1="10" x2="718" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <text x="8" y="26" font-size="11" fill="#444" font-weight="500">Base</text>
+          <line x1="271" y1="15" x2="271" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <line x1="271" y1="22" x2="336" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="336" y="9" width="212" height="26" fill="#e8ecf0" stroke="#b0b8c4" stroke-width="1.5" rx="2"/>
+          <line x1="420" y1="9" x2="420" y2="35" stroke="#1a3a5c" stroke-width="2.5"/>
+          <line x1="548" y1="22" x2="548" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <line x1="548" y1="15" x2="548" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <text x="265" y="7" font-size="9" fill="#888" text-anchor="middle">£69k</text>
+          <text x="420" y="7" font-size="9" fill="#1a3a5c" text-anchor="middle" font-weight="600">med £76k</text>
+          <text x="556" y="7" font-size="9" fill="#888" text-anchor="middle">£82k</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-svg-wrap">
+        <svg width="740" height="68" viewBox="0 0 740 68" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+          <text x="80"  y="55" font-size="10" fill="#888" text-anchor="middle">£25k</text>
+          <text x="239" y="55" font-size="10" fill="#888" text-anchor="middle">£35k</text>
+          <text x="399" y="55" font-size="10" fill="#888" text-anchor="middle">£45k</text>
+          <text x="558" y="55" font-size="10" fill="#888" text-anchor="middle">£55k</text>
+          <text x="718" y="55" font-size="10" fill="#888" text-anchor="middle">£65k</text>
+          <line x1="80"  y1="10" x2="80"  y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="239" y1="10" x2="239" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="399" y1="10" x2="399" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="558" y1="10" x2="558" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="718" y1="10" x2="718" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <text x="8" y="26" font-size="11" fill="#444" font-weight="500">Bonus</text>
+          <line x1="239" y1="15" x2="239" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <line x1="239" y1="22" x2="319" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="319" y="9" width="160" height="26" fill="#e8ecf0" stroke="#b0b8c4" stroke-width="1.5" rx="2"/>
+          <line x1="399" y1="9" x2="399" y2="35" stroke="#1a3a5c" stroke-width="2.5"/>
+          <line x1="479" y1="22" x2="590" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <line x1="590" y1="15" x2="590" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <text x="233" y="7" font-size="9" fill="#888" text-anchor="middle">£35k</text>
+          <text x="399" y="7" font-size="9" fill="#1a3a5c" text-anchor="middle" font-weight="600">med £45k</text>
+          <text x="598" y="7" font-size="9" fill="#888" text-anchor="middle">£57k</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-svg-wrap">
+        <svg width="740" height="68" viewBox="0 0 740 68" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+          <text x="80"  y="55" font-size="10" fill="#888" text-anchor="middle">£95k</text>
+          <text x="239" y="55" font-size="10" fill="#888" text-anchor="middle">£109k</text>
+          <text x="399" y="55" font-size="10" fill="#888" text-anchor="middle">£123k</text>
+          <text x="558" y="55" font-size="10" fill="#888" text-anchor="middle">£136k</text>
+          <text x="718" y="55" font-size="10" fill="#888" text-anchor="middle">£150k</text>
+          <line x1="80"  y1="10" x2="80"  y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="239" y1="10" x2="239" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="399" y1="10" x2="399" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="558" y1="10" x2="558" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="718" y1="10" x2="718" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <text x="8" y="26" font-size="11" fill="#444" font-weight="500">TC</text>
+          <line x1="184" y1="15" x2="184" y2="30" stroke="#6b8aab" stroke-width="1.5"/>
+          <line x1="184" y1="22" x2="266" y2="22" stroke="#6b8aab" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="266" y="9" width="231" height="26" fill="#d4e3f0" stroke="#6b8aab" stroke-width="1.5" rx="2"/>
+          <line x1="382" y1="9" x2="382" y2="35" stroke="#1a3a5c" stroke-width="2.5"/>
+          <line x1="497" y1="22" x2="590" y2="22" stroke="#6b8aab" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <line x1="590" y1="15" x2="590" y2="30" stroke="#6b8aab" stroke-width="1.5"/>
+          <text x="178" y="7" font-size="9" fill="#6b8aab" text-anchor="middle">£104k</text>
+          <text x="382" y="7" font-size="9" fill="#1a3a5c" text-anchor="middle" font-weight="600">med £121k</text>
+          <text x="598" y="7" font-size="9" fill="#6b8aab" text-anchor="middle">£139k</text>
+        </svg>
+      </div>
+    </div>
+    <ul class="summary-bullets">
+      <li>A2 median TC of £121k trails BB A2 by ~£71k — the gap is predominantly in bonus, where mid market pools are constrained by lower fee income and smaller deal volumes.</li>
+      <li>Base pay (£69k–£82k) reflects the compressed salary structure typical of boutique and mid market credit desks; some firms partially compensate with more transparent bonus formulas.</li>
+      <li>Candidates at this level considering a move should weigh the base salary discount against deal breadth — mid market A2s often carry more direct deal responsibility than BB counterparts.</li>
+    </ul>
+  </div>
+
+  <!-- MM A3 -->
+  <div class="chart-block">
+    <div class="chart-title">Associate 3 (A3) · Mid Market Banks · FY2025</div>
+    <div class="chart-note">Derived from bulge bracket data applying a 30–40% discount. Whiskers = estimated range. Each row uses its own axis. All figures gross GBP.</div>
+
+    <!-- Base axis £50k–£110k → 10.633px/k -->
+    <div class="chart-row">
+      <div class="chart-svg-wrap">
+        <svg width="740" height="68" viewBox="0 0 740 68" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+          <text x="80"  y="55" font-size="10" fill="#888" text-anchor="middle">£50k</text>
+          <text x="186" y="55" font-size="10" fill="#888" text-anchor="middle">£60k</text>
+          <text x="293" y="55" font-size="10" fill="#888" text-anchor="middle">£70k</text>
+          <text x="399" y="55" font-size="10" fill="#888" text-anchor="middle">£80k</text>
+          <text x="506" y="55" font-size="10" fill="#888" text-anchor="middle">£90k</text>
+          <text x="612" y="55" font-size="10" fill="#888" text-anchor="middle">£100k</text>
+          <text x="718" y="55" font-size="10" fill="#888" text-anchor="middle">£110k</text>
+          <line x1="80"  y1="10" x2="80"  y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="186" y1="10" x2="186" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="293" y1="10" x2="293" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="399" y1="10" x2="399" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="506" y1="10" x2="506" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="612" y1="10" x2="612" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="718" y1="10" x2="718" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <text x="8" y="26" font-size="11" fill="#444" font-weight="500">Base</text>
+          <line x1="388" y1="15" x2="388" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <line x1="388" y1="22" x2="409" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="409" y="9" width="75" height="26" fill="#e8ecf0" stroke="#b0b8c4" stroke-width="1.5" rx="2"/>
+          <line x1="431" y1="9" x2="431" y2="35" stroke="#1a3a5c" stroke-width="2.5"/>
+          <line x1="484" y1="22" x2="484" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <line x1="484" y1="15" x2="484" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <text x="382" y="7" font-size="9" fill="#888" text-anchor="middle">£79k</text>
+          <text x="431" y="7" font-size="9" fill="#1a3a5c" text-anchor="middle" font-weight="600">med £83k</text>
+          <text x="492" y="7" font-size="9" fill="#888" text-anchor="middle">£88k</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Bonus axis £50k–£110k → 10.633px/k -->
+    <div class="chart-row">
+      <div class="chart-svg-wrap">
+        <svg width="740" height="68" viewBox="0 0 740 68" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+          <text x="80"  y="55" font-size="10" fill="#888" text-anchor="middle">£50k</text>
+          <text x="186" y="55" font-size="10" fill="#888" text-anchor="middle">£60k</text>
+          <text x="293" y="55" font-size="10" fill="#888" text-anchor="middle">£70k</text>
+          <text x="399" y="55" font-size="10" fill="#888" text-anchor="middle">£80k</text>
+          <text x="506" y="55" font-size="10" fill="#888" text-anchor="middle">£90k</text>
+          <text x="612" y="55" font-size="10" fill="#888" text-anchor="middle">£100k</text>
+          <text x="718" y="55" font-size="10" fill="#888" text-anchor="middle">£110k</text>
+          <line x1="80"  y1="10" x2="80"  y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="186" y1="10" x2="186" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="293" y1="10" x2="293" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="399" y1="10" x2="399" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="506" y1="10" x2="506" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="612" y1="10" x2="612" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="718" y1="10" x2="718" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <text x="8" y="26" font-size="11" fill="#444" font-weight="500">Bonus</text>
+          <line x1="154" y1="15" x2="154" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <line x1="154" y1="22" x2="239" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="239" y="9" width="245" height="26" fill="#e8ecf0" stroke="#b0b8c4" stroke-width="1.5" rx="2"/>
+          <line x1="314" y1="9" x2="314" y2="35" stroke="#1a3a5c" stroke-width="2.5"/>
+          <line x1="484" y1="22" x2="484" y2="22" stroke="#aaa" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <line x1="484" y1="15" x2="484" y2="30" stroke="#aaa" stroke-width="1.5"/>
+          <text x="148" y="7" font-size="9" fill="#888" text-anchor="middle">£57k</text>
+          <text x="314" y="7" font-size="9" fill="#1a3a5c" text-anchor="middle" font-weight="600">med £72k</text>
+          <text x="492" y="7" font-size="9" fill="#888" text-anchor="middle">£88k</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- TC axis £110k–£200k → 7.089px/k -->
+    <div class="chart-row">
+      <div class="chart-svg-wrap">
+        <svg width="740" height="68" viewBox="0 0 740 68" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+          <text x="80"  y="55" font-size="10" fill="#888" text-anchor="middle">£110k</text>
+          <text x="239" y="55" font-size="10" fill="#888" text-anchor="middle">£132k</text>
+          <text x="399" y="55" font-size="10" fill="#888" text-anchor="middle">£155k</text>
+          <text x="558" y="55" font-size="10" fill="#888" text-anchor="middle">£177k</text>
+          <text x="718" y="55" font-size="10" fill="#888" text-anchor="middle">£200k</text>
+          <line x1="80"  y1="10" x2="80"  y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="239" y1="10" x2="239" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="399" y1="10" x2="399" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="558" y1="10" x2="558" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <line x1="718" y1="10" x2="718" y2="35" stroke="#e8e8e8" stroke-width="1"/>
+          <text x="8" y="26" font-size="11" fill="#444" font-weight="500">TC</text>
+          <line x1="257" y1="15" x2="257" y2="30" stroke="#6b8aab" stroke-width="1.5"/>
+          <line x1="257" y1="22" x2="326" y2="22" stroke="#6b8aab" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="326" y="9" width="222" height="26" fill="#d4e3f0" stroke="#6b8aab" stroke-width="1.5" rx="2"/>
+          <line x1="406" y1="9" x2="406" y2="35" stroke="#1a3a5c" stroke-width="2.5"/>
+          <line x1="548" y1="22" x2="548" y2="22" stroke="#6b8aab" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <line x1="548" y1="15" x2="548" y2="30" stroke="#6b8aab" stroke-width="1.5"/>
+          <text x="251" y="7" font-size="9" fill="#6b8aab" text-anchor="middle">£135k</text>
+          <text x="406" y="7" font-size="9" fill="#1a3a5c" text-anchor="middle" font-weight="600">med £156k</text>
+          <text x="556" y="7" font-size="9" fill="#6b8aab" text-anchor="middle">£176k</text>
+        </svg>
+      </div>
+    </div>
+    <ul class="summary-bullets">
+      <li>MM A3 median TC of £156k sits roughly £92k below the BB A3 equivalent — the largest absolute gap across any seniority band, underscoring how bonus differentiation compounds at senior associate level.</li>
+      <li>Bonus range of £57k–£88k is now the most significant comp variable; top-of-range MM A3s approach the bottom quartile of BB A3, suggesting upward mobility for strong performers.</li>
+      <li>At A3, mid market candidates with a named deal track record are well-positioned for BB or direct buy-side moves — comp uplift on transition typically ranges from 40–70% TC.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- METHODOLOGY -->
+<section class="section" id="methodology">
+  <div class="section-label">Methodology</div>
+  <div class="section-title">Data &amp; Methodology</div>
+  <div class="methodology">
+    <p><strong>Source:</strong> Gerold &amp; Partners proprietary compensation database, compiled from direct candidate conversations, offer negotiations, and placement data. FY2025. All data points verified through direct dialogue — no survey data.</p>
+    <p><strong>Buy-side:</strong> 12 direct prints from US hedge fund / alternative credit platforms ($30bn–$50bn+ AUM), CLO, ABF, and fund finance mandates. Carry excluded from all TC figures.</p>
+    <p><strong>Sell-side (BB):</strong> Ranges derived from multiple conversations across bulge bracket bank structured credit, CLO, and ABF desks in London. Middle market figures apply a 30–40% discount to BB ranges, consistent with observed market practice.</p>
+    <p><strong>Figures:</strong> Total comp = base + annual discretionary cash bonus. Deferred equity / RSUs and carry excluded. All figures gross, pre-tax, GBP. Individual data points anonymised with ±£1–10k noise.</p>
+  </div>
+</section>
+
+</div><!-- /main -->
+
+<div style="margin-left: 200px; margin-bottom: 16px; padding: 12px 18px; background: #fff8ec; border-left: 3px solid #c8a96e; font-family: Inter, sans-serif; font-size: 13px; color: #333;">
+  <strong>Anonymity notice:</strong> To ensure the complete anonymity of all individuals, we have added or subtracted between £1–10k from individual data points across all figures in this report.
+</div>
+
+<div class="report-footer" style="margin-left: 200px;">
+  <span>Gerold &amp; Partners · Executive Search &amp; Advisory</span>
+  <span><a href="mailto:recruitment@geroldpartners.com">recruitment@geroldpartners.com</a></span>
+  <span>Confidential · London 2026</span>
+</div>
+
+<script>
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-link');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const id = entry.target.getAttribute('id');
+      navLinks.forEach(link => { link.classList.toggle('active', link.getAttribute('href') === '#' + id); });
+    }
+  });
+}, { threshold: 0.3, rootMargin: '-50px 0px -50px 0px' });
+sections.forEach(s => observer.observe(s));
+</script>
+</body>
+</html>
