@@ -345,6 +345,93 @@ body {
 
 .report-footer a { color: #999; text-decoration: none; }
 
+/* ── ACCESS GATE ── */
+#gate-overlay {
+  position: fixed;
+  inset: 0;
+  background: #000;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.gate-card {
+  background: #111;
+  border: 1px solid #222;
+  padding: 48px 44px;
+  max-width: 420px;
+  width: 100%;
+  border-radius: 4px;
+}
+
+.gate-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: 0.05em;
+  margin-bottom: 28px;
+}
+
+.gate-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 10px;
+  line-height: 1.2;
+}
+
+.gate-sub {
+  font-size: 13px;
+  color: #888;
+  line-height: 1.65;
+  margin-bottom: 28px;
+}
+
+.gate-input {
+  width: 100%;
+  background: #000;
+  border: 1px solid #333;
+  color: var(--white);
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  padding: 12px 14px;
+  border-radius: 3px;
+  outline: none;
+  margin-bottom: 8px;
+  letter-spacing: 0.1em;
+}
+
+.gate-input:focus { border-color: #555; }
+
+.gate-error {
+  font-size: 12px;
+  color: #c0392b;
+  min-height: 18px;
+  margin-bottom: 16px;
+}
+
+.gate-btn {
+  width: 100%;
+  background: var(--white);
+  color: var(--black);
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border: none;
+  padding: 13px;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.gate-btn:hover { background: #e0e0e0; }
+
 /* ── RESPONSIVE ── */
 @media (max-width: 900px) {
   .side-nav { display: none; }
@@ -696,16 +783,37 @@ body {
 (function() {
   const KEY = 'gp_pm_comp_2026';
   const CODE = '1234';
-  if (sessionStorage.getItem(KEY) !== 'ok') {
-    document.body.style.display = 'none';
-    const code = prompt('Enter access code:');
-    if (code === CODE) {
+  if (sessionStorage.getItem(KEY) === 'ok') return;
+  const overlay = document.createElement('div');
+  overlay.id = 'gate-overlay';
+  overlay.innerHTML = `
+    <div class="gate-card">
+      <div class="gate-logo">G&amp;P</div>
+      <h2 class="gate-title">Access Required</h2>
+      <p class="gate-sub">Enter the access code provided by Gerold &amp; Partners.</p>
+      <input type="password" id="gate-input" class="gate-input" placeholder="Access code" autocomplete="off" />
+      <p id="gate-error" class="gate-error"></p>
+      <button id="gate-btn" class="gate-btn">Continue</button>
+    </div>`;
+  document.body.prepend(overlay);
+  document.body.style.overflow = 'hidden';
+
+  function attempt() {
+    const val = document.getElementById('gate-input').value;
+    if (val === CODE) {
       sessionStorage.setItem(KEY, 'ok');
-      document.body.style.display = '';
+      overlay.remove();
+      document.body.style.overflow = '';
     } else {
-      document.body.innerHTML = '<div style="display:flex;align-items:center;justify-content:center;height:100vh;font-family:Inter,sans-serif;font-size:15px;color:#666;">Access denied.</div>';
+      document.getElementById('gate-error').textContent = 'Incorrect code. Please try again.';
+      document.getElementById('gate-input').value = '';
+      document.getElementById('gate-input').focus();
     }
   }
+  document.getElementById('gate-btn').addEventListener('click', attempt);
+  document.getElementById('gate-input').addEventListener('keydown', function(e) {
+    if (e.key === 'Enter') attempt();
+  });
 })();
 
 const sections = document.querySelectorAll('section[id], div[id]');
